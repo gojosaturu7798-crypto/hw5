@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Multiplication Function</title>
+</head>
+
+<body>
+
+    <h2>Multiplication Calculator</h2>
+
+    <label>Enter First Number:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="number" id="num2"><br><br>
+
+    <button onclick="multiplyNumbers()">Multiply</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function multiply(a, b) {
+
+            // Condition when one value is undefined or empty
+            if (a === "" || b === "") {
+                return "Please enter both numbers";
+            }
+
+            return a * b;
+        }
+
+        function multiplyNumbers() {
+            let n1 = document.getElementById("num1").value;
+            let n2 = document.getElementById("num2").value;
+
+            let output = multiply(n1, n2);
+
+            document.getElementById("result").innerHTML = "Result: " + output;
+        }
+
+    </script>
+
+</body>
+
+</html>
